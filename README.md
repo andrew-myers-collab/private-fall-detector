@@ -4,6 +4,8 @@ not rely on it in place of a listed personal emergency response system or medica
 
 # falldetect
 
+[![ci](https://github.com/andrew-myers-collab/private-fall-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/private-fall-detector/actions/workflows/ci.yml)
+
 ## Problem
 Many people who live alone fear a fall that they cannot report. Most fall alert products send motion data to a
 cloud service. `falldetect` is a local-only fall detector for a waist-worn 3-axis accelerometer. It uses
